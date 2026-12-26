@@ -3,6 +3,7 @@
 **Forecasting and prioritizing exploited software vulnerabilities with public U.S. government data**
 
 **Status:** First version complete (10 of 10 steps) | [Read the short paper](paper.md)
+
 **Live demo:** [vulnpulse-sarat.streamlit.app](https://vulnpulse-sarat.streamlit.app) 
 
 ## The problem
