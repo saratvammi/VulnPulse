@@ -2,7 +2,8 @@
 
 **Forecasting and prioritizing exploited software vulnerabilities with public U.S. government data**
 
-**Status:** In progress (8 of 10 steps complete)
+**Status:** In progress (9 of 10 steps complete)
+**Live demo:** [vulnpulse-sarat.streamlit.app](https://vulnpulse-sarat.streamlit.app) 
 
 ## The problem
 Many new software weaknesses are published every day, and security teams cannot fix them all at once. This project asks two questions:
@@ -28,7 +29,7 @@ Many new software weaknesses are published every day, and security teams cannot 
 - [x] Step 8: Explain why the model gives each ranking
 
 **Part C: Share the work**
-- [ ] Step 9: Build a small demo app
+- [x] Step 9: Build a small demo app
 - [ ] Step 10: Write the final results, limitations, and a short paper
 
 ## Finding so far
