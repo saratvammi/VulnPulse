@@ -42,6 +42,7 @@ Test period: December 2025 to November 2026, predicting one month ahead.
 | 3-month average (baseline) | **6.1** |
 | Linear regression | 7.3 |
 | Random forest | 7.9 |
+
 The simple baseline performed best. Likely reasons are the small number of training months and the rise in late 2026. The test covers only 12 months, so these results are early findings.
 
 ## Part B results
@@ -61,6 +62,16 @@ Attacked weaknesses found when a team can fix only a fixed number:
 
 The model uses logistic regression with severity details and description words. These results are after removing sentences that directly mention known attacks. The advantage is largest for short lists and almost disappears at 5,000.
 
+## Part C results
+- **Demo app:** [Try VulnPulse](https://vulnpulse-sarat.streamlit.app). Enter the details of a published weakness to see how it ranks against the 2026 test weaknesses. The rank is not the probability of an attack.
+- **Short paper:** [Read the paper](paper.md). It explains the method, results, limitations, and next steps. It is not peer reviewed.
+
+## Final results
+1. **Forecasting:** The simple 3-month average (error 6.1) performed better than linear regression (7.3) and random forest (7.9).
+2. **Ranking:** With 1,000 fixes, the model found 35 of 119 attacked weaknesses. The severity score alone found 13.
+3. **Main lesson:** In this test, machine learning did not improve the monthly forecast, but it helped choose what to fix first when a team could fix only a few weaknesses.
+4. **Next step:** Compare the model with EPSS (Exploit Prediction Scoring System), an existing system that estimates the chance of attack.
+
 ## Limitations
 - The model still misses most attacked weaknesses: 84 of 119 at 1,000 fixes.
 - KEV lists known attacks only, so some attacked weaknesses may be missing.
@@ -69,7 +80,7 @@ The model uses logistic regression with severity details and description words. 
 - The model was tested on one time period only.
 
 ## Validation
-Models will be trained on past data and tested only on later data, so that future information does not leak into training.
+Models were trained on past data and tested only on later data. This helps stop future information from entering the training.
 
 ## Author
 Sarat Chandra Vammi | vammisarat@gmail.com
