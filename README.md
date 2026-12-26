@@ -2,7 +2,7 @@
 
 **Forecasting and prioritizing exploited software vulnerabilities with public U.S. government data**
 
-**Status:** In progress (9 of 10 steps complete)
+**Status:** First version complete (10 of 10 steps) | [Read the short paper](paper.md)
 **Live demo:** [vulnpulse-sarat.streamlit.app](https://vulnpulse-sarat.streamlit.app) 
 
 ## The problem
@@ -30,7 +30,7 @@ Many new software weaknesses are published every day, and security teams cannot 
 
 **Part C: Share the work**
 - [x] Step 9: Build a small demo app
-- [ ] Step 10: Write the final results, limitations, and a short paper
+- [x] Step 10: Write the final results, limitations, and a short paper
 
 ## Finding so far
 The peaks in November 2021 and March 2022 mostly do not show new attacks. In November 2021, 287 of 291 entries were added on one day, when the list began. In March 2022, about 94% had a CVE ID from an earlier year. Forecasting therefore uses January 2023 to November 2026.
